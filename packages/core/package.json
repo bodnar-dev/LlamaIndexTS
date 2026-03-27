@@ -392,7 +392,7 @@
     "@edge-runtime/vm": "^4.0.4",
     "ajv": "^8.17.1",
     "bunchee": "6.2.0",
-    "happy-dom": "^15.11.6",
+    "happy-dom": "^20.8.8",
     "natural": "^8.0.1"
   },
   "dependencies": {
